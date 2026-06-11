@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Heart to Heart — Luiz & Millena</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="hearts-layer" id="heartsLayer"></div>
+
+  <main id="lockScreen" class="screen active lock-screen">
+    <div class="glass-card intro-card">
+      <div class="mini-label">um jogo feito pelo Gatinho</div>
+      <h1>Heart to Heart</h1>
+      <p class="subtitle">Antes de entrar, responda uma lembrança.</p>
+      <label for="password">Qual era a primeira coisa que eu disse para você?</label>
+      <input id="password" type="password" autocomplete="off" placeholder="digite a senha..."/>
+      <button class="main-btn" id="unlockBtn">Entrar no jogo</button>
+      <p id="lockError" class="error"></p>
+    </div>
+  </main>
+
+  <main id="gameScreen" class="screen game-screen">
+    <header class="topbar">
+      <div>
+        <strong>Heart to Heart</strong>
+        <span>Luiz ❤️ Millena</span>
+      </div>
+      <div class="audio-box">
+        <button id="musicToggle" class="icon-btn">⏸</button>
+        <input id="volume" type="range" min="0" max="1" step="0.01" value="0.45">
+      </div>
+    </header>
+
+    <audio id="bgMusic" loop>
+      <source src="assets/music/heart-to-heart.mp3" type="audio/mpeg">
+    </audio>
+
+    <section id="scene" class="scene">
+      <div class="scene-art" id="sceneArt">
+        <div class="moon"></div>
+        <div class="anime-card">
+          <div class="avatar boy"></div>
+          <div class="avatar girl"></div>
+        </div>
+      </div>
+      <div class="dialogue glass-card">
+        <p class="chapter" id="chapterLabel">Capítulo 0</p>
+        <h2 id="sceneTitle">Toda história tem um começo.</h2>
+        <p id="sceneText">A nossa começou em uma quadra de basquete.</p>
+        <div id="choiceArea" class="choice-area"></div>
+        <button class="main-btn" id="nextBtn">Continuar</button>
+      </div>
+    </section>
+
+    <section class="panel glass-card">
+      <h2>⏳ Tempo juntos</h2>
+      <p>Desde <strong>25/04/2026</strong></p>
+      <div class="counter" id="counter">
+        <span>0 dias</span><span>0 horas</span><span>0 min</span><span>0 seg</span>
+      </div>
+    </section>
+
+    <section class="panel glass-card">
+      <h2>🏆 Conquistas</h2>
+      <div class="badges" id="badges"></div>
+    </section>
+
+    <section class="panel glass-card media-panel">
+      <h2>🎥 Momentos</h2>
+      <p>Vídeos guardados dentro da história.</p>
+      <div class="video-grid">
+        <article>
+          <h3>Pedido de namoro</h3>
+          <video controls preload="metadata" src="assets/video/pedido-namoro.mp4"></video>
+        </article>
+        <article>
+          <h3>Memória extra</h3>
+          <video controls preload="metadata" src="assets/video/momento-1.mp4"></video>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel glass-card photos-panel">
+      <h2>📸 Galeria secreta</h2>
+      <div class="polaroids">
+        <figure><img src="assets/img/foto-1.jpeg" alt="Foto de Luiz e Millena"><figcaption>Prova de que somos completamente normais.</figcaption></figure>
+        <figure><img src="assets/img/foto-2.jpeg" alt="Foto de Luiz e Millena"><figcaption>Um pedacinho da nossa história.</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="musicRoom" class="panel glass-card music-room">
+      <h2>🎵 Sala das Memórias Musicais</h2>
+      <p>Toque uma música e leia as frases que aparecem.</p>
+      <div class="music-grid" id="musicGrid"></div>
+      <div class="music-memory">
+        <audio id="songPlayer" controls></audio>
+        <h3 id="songTitle">Escolha uma música</h3>
+        <p id="songPhrase">Cada música guarda uma parte da história.</p>
+        <button id="nextPhrase" class="soft-btn">Próxima frase</button>
+      </div>
+    </section>
+
+    <section class="panel glass-card secret-audios">
+      <h2>🎙️ Memórias secretas</h2>
+      <p>Coisas que o Gatinho disse sobre você quando você não estava ouvindo.</p>
+      <div class="audio-grid">
+        <article>
+          <h3>Gravação 1</h3>
+          <audio controls src="assets/audio/audio-secreto-1.mp4"></audio>
+        </article>
+        <article>
+          <h3>Gravação 2</h3>
+          <audio controls src="assets/audio/audio-secreto-2.mp4"></audio>
+        </article>
+      </div>
+    </section>
+
+    <section id="finalLetter" class="panel glass-card final-letter">
+      <h2>💌 Carta final</h2>
+      <div class="letter-text">
+        <p>Cheirosinha, se você chegou até aqui, então já passou por uma parte da nossa história.</p>
+        <p>Passou pela quadra, pelo começo, pela conversa, pelo primeiro beijo, pelo pedido de namoro e por todas essas pequenas coisas que parecem simples, mas que para mim significam muito.</p>
+        <p>Eu gosto do seu jeito de falar, da sua risada, das suas brisas, dos seus pulinhos, do seu jeito desleixado e até dos tapas que você me dá quando fica brava.</p>
+        <p>Eu gosto do jeito que você me trata, do jeito que você tenta aprender as coisas que eu mostro, seja física, astronomia, alguma série ou qualquer coisa nova.</p>
+        <p>Eu tenho orgulho de você. Orgulho da sua vontade de crescer, da sua curiosidade, do seu esforço e do potencial que você tem, mesmo quando você não consegue enxergar.</p>
+        <p>Você é muito mais linda do que acredita. Em cada detalhe. E eu queria que você pudesse se ver um pouquinho do jeito que eu vejo.</p>
+        <p>Se eu pudesse guardar apenas uma parte da nossa história, eu guardaria aqueles dias na quadra. Porque foi ali que tudo começou. Foi ali que a vida colocou você no meu caminho.</p>
+        <p>Seja você mesma, meu amor.</p>
+        <p><strong>Eu sou aquele, o único no mundo inteiro, que vai amar seus defeitos e seus acertos do jeitinho que eles são.</strong></p>
+      </div>
+      <div class="final-audio">
+        <h3>Antes de ir embora...</h3>
+        <p>Eu queria te dizer mais uma coisa.</p>
+        <audio controls src="assets/audio/audio-final.ogg"></audio>
+      </div>
+      <div class="ending">
+        <h2>Luiz ❤️ Millena</h2>
+        <p>Desde 25/04/2026</p>
+        <p>Fim? Ainda não. Essa história continua sendo escrita todos os dias.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
